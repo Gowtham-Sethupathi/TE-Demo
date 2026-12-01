@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Website Demos</title>
+  <meta name="robots" content="noindex">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root { --ink: #1c1b22; --muted: #6b6878; --line: #e9e7ef; --accent: #4f46e5; --bg: #f7f7fb; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: "Poppins", system-ui, sans-serif; color: var(--ink); background: var(--bg); line-height: 1.6; }
+    .wrap { width: min(1100px, 100% - 40px); margin: 0 auto; padding: 64px 0 80px; }
+    h1 { font-size: clamp(28px, 4vw, 40px); margin: 0 0 8px; }
+    .sub { color: var(--muted); margin: 0 0 40px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 22px; }
+    .card { display: flex; flex-direction: column; background: #fff; border: 1px solid var(--line); border-radius: 16px; overflow: hidden; text-decoration: none; color: inherit; transition: transform .25s, box-shadow .25s; }
+    .card:hover { transform: translateY(-4px); box-shadow: 0 16px 36px -16px rgba(30, 20, 60, .25); }
+    .card__top { height: 120px; display: flex; align-items: flex-end; padding: 18px 22px; color: #fff; }
+    .card__top span { font-size: 12px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; background: rgba(255,255,255,.2); padding: 4px 10px; border-radius: 999px; }
+    .card__body { padding: 20px 22px 22px; display: flex; flex-direction: column; flex: 1; }
+    .card h2 { font-size: 18px; margin: 0 0 6px; }
+    .card p { font-size: 14.5px; color: var(--muted); margin: 0 0 16px; }
+    .card__link { margin-top: auto; font-size: 13.5px; font-weight: 600; color: var(--accent); word-break: break-all; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <h1>Website Demos</h1>
+    <p class="sub">Each demo has its own link. Open one to preview it, or copy its address to share it with a client.</p>
+
+    <div class="grid">
+      <a class="card" href="/makeup-artist-tamil/">
+        <div class="card__top" style="background: linear-gradient(135deg, #7c1734, #c69433)"><span>Beauty</span></div>
+        <div class="card__body"><h2>Vetri Makeovers</h2><p>Bridal makeup artist from Chennai, styled for a Tamil Nadu audience. Maroon and gold.</p><span class="card__link">/makeup-artist-tamil/</span></div>
+      </a>
+      <a class="card" href="/makeup-artist/">
+        <div class="card__top" style="background: linear-gradient(135deg, #2b2028, #b88a6a)"><span>Beauty</span></div>
+        <div class="card__body"><h2>Aria Valentine</h2><p>Luxury makeup artistry portfolio with an editorial look.</p><span class="card__link">/makeup-artist/</span></div>
+      </a>
+      <a class="card" href="/dental-clinic/">
+        <div class="card__top" style="background: linear-gradient(135deg, #0f4c75, #3bb4c1)"><span>Healthcare</span></div>
+        <div class="card__body"><h2>Pearlcrest Dental</h2><p>Dental clinic website for advanced and cosmetic dentistry.</p><span class="card__link">/dental-clinic/</span></div>
+      </a>
+    </div>
+  </main>
+</body>
+</html>
